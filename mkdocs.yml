@@ -1,0 +1,10 @@
+site_name: Littleton Home Care Notes
+site_url: https://littletonhomecare.readthedocs.io/
+docs_dir: docs
+use_directory_urls: false
+
+theme:
+  name: readthedocs
+
+nav:
+  - Home: index.html
